@@ -14030,6 +14030,31 @@
    {
       "_" : [
          {
+            "page_id" : 48794
+         }
+      ],
+      "同訓異字" : [
+         {
+            "text" : "印",
+            "xml" : "\u003Csw-ch xmlns=\u0022urn:x-suika-fam-cx:markup:suikawiki:0:9:\u0022>印\u003C/sw-ch>"
+         }
+      ],
+      "文字" : [
+         {
+            "text" : "記",
+            "xml" : "\u003Csw-ch xmlns=\u0022urn:x-suika-fam-cx:markup:suikawiki:0:9:\u0022>記\u003C/sw-ch>"
+         }
+      ],
+      "関連" : [
+         {
+            "text" : "紀",
+            "xml" : "\u003Csw-ch xmlns=\u0022urn:x-suika-fam-cx:markup:suikawiki:0:9:\u0022>紀\u003C/sw-ch>"
+         }
+      ]
+   },
+   {
+      "_" : [
+         {
             "page_id" : 48083
          }
       ],
